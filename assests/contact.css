@@ -1,0 +1,45 @@
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px 5px;
+    width: 100%;
+}
+
+.navbar-brand img {
+    width: 100px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.navbar-nav {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+}
+
+.navbar-nav .nav-link {
+    white-space: nowrap;
+}
+.bottom1:hover{
+    border-bottom: 2px solid cadetblue;
+  }
+  .bottom2:hover{
+    border-bottom: 2px solid cadetblue;
+  }
+  .bottom4:hover{
+    border-bottom: 2px solid cadetblue;
+  }
+  .top1 :hover{
+    border-bottom: 2px solid cadetblue;
+  }
+  .bottom3{
+    border-top: 2px solid cadetblue;
+  }
+.b:hover{
+  color: cadetblue;
+}
+.nav-item{
+  font-family: Cambria;
+}
