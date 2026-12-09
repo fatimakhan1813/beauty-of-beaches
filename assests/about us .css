@@ -1,42 +1,33 @@
-.navbar {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 5px 5px;
-    width: 100%;
-}
+
 
 .navbar-brand img {
     width: 100px;
     height: 60px;
     object-fit: contain;
 }
-
-.navbar-nav {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    gap: 20px;
-}
-
-.navbar-nav .nav-link {
-    white-space: nowrap;
-}
- .bottom1:hover{
+.top2:hover{
     border-bottom: 2px solid cadetblue;
   }
-  .bottom3:hover{
+  .top3:hover{
+    border-bottom: 2px solid cadetblue;
+  }.top1:hover{
     border-bottom: 2px solid cadetblue;
   }
-    .bottom4:hover{
+    .top5:hover{
     border-bottom: 2px solid cadetblue;
   }
-  .top1:hover{
-    border-bottom: 2px solid cadetblue;
-  }
-  .bottom2{
+  .top4{
     border-top: 2px solid cadetblue;
   }
+
 .nav-item{
   font-family: Cambria;
+  font-size: 23px;
+  font-weight: bolder;
+  margin-right: 12px;
+}
+.botton{
+  font-family: Cambria;
+  border: 2px solid black;
+  background-color: cadetblue;
 }
