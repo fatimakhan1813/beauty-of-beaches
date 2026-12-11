@@ -28,15 +28,87 @@
   border: 2px solid black;
   background-color: cadetblue;
 }
-/* .slider{
-  margin-bottom: 300px;
-} */
-.a{
-  font-size: 65px;
-  font-family:century;
-  color:blanchedalmond;
+.a {
+    font-size: 65px;
+    font-family: century;
+    color: yellow !important;
+    line-height: 1.1;
 }
-.b{
-  color:azure;
-  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-} 
+.b {
+    color: chartreuse !important;
+    text-shadow: 4px 4px 5px black;
+    font-family: Cambria, Cochin, Georgia, Times,
+                 'Times New Roman', serif;
+}
+.carousel-item {
+    position: relative;
+}
+
+.carousel-item img {
+    width: 100%;
+    height: 620px;
+    object-fit: cover;
+    object-position: center;
+}
+.carousel-item::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: 1;
+}
+.carousel-caption {
+    z-index: 2;
+    bottom: auto;
+    top: 50%;
+    transform: translateY(-50%);
+}
+@media (max-width: 991px) {
+    .a {
+        font-size: 45px;
+    }
+
+    .carousel-item img {
+        height: 600px;
+    }
+
+    .carousel-caption {
+        width: 100%;
+        left: 0;
+        right: 0;
+    }
+}
+@media (max-width: 767px) {
+    .a {
+        font-size: 32px;
+    }
+
+    .b {
+        font-size: 16px;
+    }
+
+    .carousel-item img {
+        height: 750px;
+    }
+
+    .carousel-caption {
+        padding: 10px 25px;
+    }
+}
+@media (max-width: 480px) {
+    .a {
+        font-size: 25px;
+    }
+    .b {
+        font-size: 14px;
+    }
+ .carousel-item img {
+        height: 780px;
+    }
+
+    .carousel-caption {
+        padding: 10px 15px;
+    }
+}
