@@ -1,6 +1,6 @@
 .navbar-brand img {
-    width: 100px;
-    height: 60px;
+    width: auto;
+    height: 55px;
     object-fit: contain;
 }
 .top2:hover{
