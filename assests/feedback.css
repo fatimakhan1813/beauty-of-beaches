@@ -1,0 +1,126 @@
+.navbar-brand img {
+    width: auto;
+    height: 55px;
+    object-fit: contain;
+}
+.top2:hover{
+    border-bottom: 2px solid cadetblue;
+  }
+  .top3:hover{
+    border-bottom: 2px solid cadetblue;
+  }.top4:hover{
+    border-bottom: 2px solid cadetblue;
+  }
+    .top5:hover{
+    border-bottom: 2px solid cadetblue;
+  }
+  .top6{
+    border-top: 2px solid cadetblue;
+  }
+     .top6:hover{
+    border-bottom: 2px solid cadetblue;
+  }
+     .top7:hover{
+    border-bottom: 2px solid cadetblue;
+  }
+  .nav-item{
+  font-family: Cambria;
+  font-size: 23px;
+  font-weight: bolder;
+  margin-right: 12px;
+}
+.botton{
+  font-family: Cambria;
+  border: 2px solid black;
+  background-color: cadetblue;
+}
+  .decorate{
+    font-family: cambria;
+     font-size:30px;
+     color: cadetblue;
+    font-weight: bolder;
+  }
+    .b{
+    text-decoration: none;
+  }
+  .feedback-box { 
+    max-width: 500px;
+    width: 90%; margin: 0 auto;
+     font-family: cambria; }
+  input, select, textarea { width: 100%; padding: 10px; margin: 8px 0; border-radius: 8px; border: 2px solid rgb(130, 135, 206) ;  background:rgb(183, 220, 221);}
+  button { width: 100%; padding: 12px; background:rgb(87, 87, 185) ; color: white; border: black; border-radius: 8px; font-size: 16px; }
+  .rating {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+}
+
+.rating input {
+    display: none;
+}
+
+.rating label {
+    font-size: 35px;
+    color: lightgray;
+    cursor: pointer;
+}
+
+.rating input:checked ~ label,
+.rating label:hover,
+.rating label:hover ~ label {
+    color: rgb(235, 205, 35);
+}
+#rate{
+   width: 100%; padding: 10px; margin: 8px 0; border-radius: 8px; border: 2px solid rgb(130, 135, 206) ;  background:rgb(183, 220, 221);
+}
+.registerbox{ 
+    max-width: 500px;
+    width: 90%; margin: 0 auto;
+     font-family: cambria; }
+  #name,#pass,#address,#country,#number,#mail,#botton{ width: 100%; padding: 10px; margin: 8px 0; border-radius: 8px; border: 2px solid rgb(130, 135, 206) ;  background:rgb(183, 220, 221);}
+  #botton1{ width: 100%; padding: 12px; background:rgb(87, 87, 185) ; color: white; border:4px solid rgb(183, 220, 221) ; border-radius: 8px; font-size: 16px; }
+  .link-3{
+        color: beige;
+        text-decoration: none
+       }
+.link-1{
+          text-decoration: none;
+          color: beige;
+          font-family: cambria;
+          font-size: 17px;
+        }
+        li a:hover{
+          color: rgb(68, 66, 187);
+        }
+       .para{
+        color: beige;
+        text-decoration: none
+       }
+.link-3{
+  letter-spacing: 2px; 
+  color: beige ;
+   margin-top: 30px;
+   font-family: century;
+}
+.ticker {
+    background:rgb(15, 18, 65);;
+    color: beige;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    z-index: 200;
+    padding: 12px 20px;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between; /* Yehi line 3 kono me karegi */
+    align-items: center;
+}
+
+.ticker-content {
+    white-space: nowrap;
+    display: inline-block;
+    animation: scrollTicker 25s linear infinite;
+}
+body {
+    padding-bottom: 50px;
+}

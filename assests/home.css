@@ -17,6 +17,13 @@
   .top1{
     border-top: 2px solid cadetblue;
   }
+     .top6:hover{
+    border-bottom: 2px solid cadetblue;
+  }
+     .top7:hover{
+    border-bottom: 2px solid cadetblue;
+  }
+
 .nav-item{
   font-family: Cambria;
   font-size: 23px;
@@ -111,4 +118,144 @@
     .carousel-caption {
         padding: 10px 15px;
     }
+}
+@keyframes myMarquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+.menu-box {
+  padding: 20px;
+}
+.menu-top {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 80px;
+}
+.card1 {
+  background-color: lightblue;
+  padding: 15px;
+  margin: 10px 0px 10px 0px;
+}
+.card2 {
+  background: white;
+  padding: 15px;
+  margin: 10px 0px 10px 0px;
+}
+.card3 {
+  background: white;
+  padding: 15px;
+  margin: 10px 0px 40px 0px;
+}
+.card4{
+  background: lightblue;
+  padding: 15px;
+  margin: 10px 0px 40px 0px;
+}
+.item {
+  display: flex;
+  justify-content:space-between;
+  border-bottom: 1px dashed black;
+  font-family: cambria;
+  margin-top: 25px;
+}
+.btn-blue {
+  background: cadetblue;
+  color: white;
+  border: 2px solid black;
+  font-family: cambria;
+  padding: 10px 10px;
+}
+.link-3{
+        color: beige;
+        text-decoration: none
+       }
+.link-1{
+          text-decoration: none;
+          color: beige;
+          font-family: cambria;
+          font-size: 17px;
+        }
+        li a:hover{
+          color: rgb(68, 66, 187);
+        }
+       .para{
+        color: beige;
+        text-decoration: none
+       }
+.link-3{
+  letter-spacing: 2px; 
+  color: beige ;
+   margin-top: 30px;
+   font-family: century;
+}
+.ticker {
+    background:rgb(15, 18, 65);;
+    color: beige;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    z-index: 200;
+    padding: 12px 20px;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between; /* Yehi line 3 kono me karegi */
+    align-items: center;
+}
+
+.ticker-content {
+    white-space: nowrap;
+    display: inline-block;
+    animation: scrollTicker 25s linear infinite;
+}
+body {
+    padding-bottom: 50px;
+}
+.link-3{
+        color: beige;
+        text-decoration: none
+       }
+.link-1{
+          text-decoration: none;
+          color: beige;
+          font-family: cambria;
+          font-size: 17px;
+        }
+        li a:hover{
+          color: rgb(68, 66, 187);
+        }
+       .para{
+        color: beige;
+        text-decoration: none
+       }
+.link-3{
+  letter-spacing: 2px; 
+  color: beige ;
+   margin-top: 30px;
+   font-family: century;
+}
+.ticker {
+    background:rgb(15, 18, 65);;
+    color: beige;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    z-index: 200;
+    padding: 12px 20px;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between; /* Yehi line 3 kono me karegi */
+    align-items: center;
+}
+
+.ticker-content {
+    white-space: nowrap;
+    display: inline-block;
+    animation: scrollTicker 25s linear infinite;
+}
+body {
+    padding-bottom: 50px;
 }

@@ -1,0 +1,108 @@
+.navbar-brand img {
+    width: auto;
+    height: 55px;
+    object-fit: contain;
+}
+.top2:hover{
+    border-bottom: 2px solid cadetblue;
+  }
+  .top3:hover{
+    border-bottom: 2px solid cadetblue;
+  }.top4:hover{
+    border-bottom: 2px solid cadetblue;
+  }
+    .top5:hover{
+    border-bottom: 2px solid cadetblue;
+  }
+  .top7{
+    border-top: 2px solid cadetblue;
+  }
+     .top6:hover{
+    border-bottom: 2px solid cadetblue;
+  }
+     .top7:hover{
+    border-bottom: 2px solid cadetblue;
+  }
+  .nav-item{
+  font-family: Cambria;
+  font-size: 23px;
+  font-weight: bolder;
+  margin-right: 12px;
+}
+.botton{
+  font-family: Cambria;
+  border: 2px solid black;
+  background-color: cadetblue;
+}
+  .decorate{
+    font-family: cambria;
+     font-size:30px;
+     color: cadetblue;
+    font-weight: bolder;
+  }
+    .b{
+    text-decoration: none;
+  }
+    .faq-box { max-width: 700px; margin: 0 auto; font-family: cambria; }
+  details {
+    background:rgb(159, 214, 216);
+    border: 2px solid transparent;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 20px;
+    box-shadow: 2px 2px 2px 2px rgb(77, 191, 226);
+   
+  }
+  summary {
+    font-weight: bold;
+    font-family: cambria;
+    color:black;
+    cursor: pointer;
+    font-size: 18px;
+  }
+  p { margin-top: 10px; color:rgb(63, 62, 62); }
+  .link-3{
+        color: beige;
+        text-decoration: none
+       }
+.link-1{
+          text-decoration: none;
+          color: beige;
+          font-family: cambria;
+          font-size: 17px;
+        }
+        li a:hover{
+          color: rgb(68, 66, 187);
+        }
+       .para{
+        color: beige;
+        text-decoration: none
+       }
+.link-3{
+  letter-spacing: 2px; 
+  color: beige ;
+   margin-top: 30px;
+   font-family: century;
+}
+.ticker {
+    background:rgb(15, 18, 65);;
+    color: beige;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    z-index: 200;
+    padding: 12px 20px;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between; /* Yehi line 3 kono me karegi */
+    align-items: center;
+}
+
+.ticker-content {
+    white-space: nowrap;
+    display: inline-block;
+    animation: scrollTicker 25s linear infinite;
+}
+body {
+    padding-bottom: 50px;
+}
