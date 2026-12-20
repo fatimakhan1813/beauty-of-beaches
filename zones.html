@@ -39,9 +39,9 @@
           <a class="nav-link top7" href="faqs.html">FAQ's</a>
         </li>
       </ul>
-      <form class="d-flex">
-       <button class="btn botton" type="button" onclick="logout()">LOGOUT</button>
-      </form>
+     <div class="d-flex" id="authButtons">
+         <!-- JS button -->
+       </div>
     </div>
   </div>
 </nav>
@@ -56,33 +56,38 @@
     </p>
 
     <div class="zone-grid">
-
-        <div class="zone-card" onclick="selectZone('East')">
-            <div class="zone-icon">🌅</div>
+        <div class="zone-card">
+         <div class="zone-icon">🌅</div>
             <h3>East Zone</h3>
             <p class="text-secondary">Explore beautiful eastern coastal destinations.</p>
-            <button>Explore East</button>
+            <a href="gallery.html#East">
+              <button>Explore East</button>
+            </a>
         </div>
-
-        <div class="zone-card" onclick="selectZone('West')">
+        <div class="zone-card">
             <div class="zone-icon">🌴</div>
             <h3>West Zone</h3>
             <p class="text-secondary">Discover stunning western beaches and coastlines.</p>
-            <button>Explore West</button>
+                 <a href="gallery.html#West">
+                   <button>Explore West</button>
+                  </a>
         </div>
-
-        <div class="zone-card" onclick="selectZone('North')">
+        <div class="zone-card" >
             <div class="zone-icon">🏝️</div>
             <h3>North Zone</h3>
             <p class="text-secondary">Explore northern coastal destinations around the world.</p>
-            <button>Explore North</button>
+               <a href="gallery.html#North">
+              <button>Explore North</button>
+            </a>
         </div>
-
-        <div class="zone-card" onclick="selectZone('South')">
+        <div class="zone-card">
             <div class="zone-icon">☀️</div>
             <h3>South Zone</h3>
             <p class="text-secondary">Enjoy beautiful southern beaches and tropical islands.</p>
-            <button>Explore South</button>
+             <a href="gallery.html#South">
+              <button>Explore South</button>
+            </a>
+        </div>
         </div>
 
     </div>
